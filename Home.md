@@ -32,3 +32,8 @@ I think solution 2 would be a good idea for our problem since the classes to be 
 https://msdn.microsoft.com/en-us/library/system.object.gettype(v=vs.110).aspx
 
 Using **GetType()** method, we can get most specific object type
+
+## null values support for objects in C# using Nullable
+https://www.infoworld.com/article/3051617/application-development/how-to-work-with-nullable-types-in-c.html
+
+https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/nullable-types/

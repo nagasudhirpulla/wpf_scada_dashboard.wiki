@@ -37,3 +37,5 @@ Using **GetType()** method, we can get most specific object type
 https://www.infoworld.com/article/3051617/application-development/how-to-work-with-nullable-types-in-c.html
 
 https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/nullable-types/
+
+## Change UserControls in WPF to achieve the tabbed view effect (If possible, use animations for transitions)

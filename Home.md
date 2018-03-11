@@ -27,3 +27,8 @@ If you have a list of mixed types of classes derived from a class that are seria
 2. Another idea can be to use an immutable string property in the object that specifies the class type, which will be useful for de-serialization. 
 
 I think solution 2 would be a good idea for our problem since the classes to be serialized are designed by us.
+
+## Get the type of a variable / object in C#
+https://msdn.microsoft.com/en-us/library/system.object.gettype(v=vs.110).aspx
+
+Using **GetType()** method, we can get most specific object type

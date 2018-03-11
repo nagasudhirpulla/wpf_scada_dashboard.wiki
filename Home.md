@@ -3,7 +3,8 @@
 Board
   Rows => Each row has optional name, position, event emitter that sends events to board.
     Cells => Each cell has optional name, position, width, height, width mode, height mode etc
-      UserControl that can acquire data config via UI as well as functions. This should implement an imterface with the
+      UserControl that can acquire data config via UI as well as functions. Hence the VizConfig will be a member of the
+      User Control. This should implement an interface with the
       following methods.
       InvokeConfigUI, SetDataCofig(IRelaventConfigInterface), GetConfig, GetConfigString,
       StopFetch, StartFetch (Handle the already running fetches), 
@@ -12,3 +13,17 @@ Board
       ShowContextMenu, HandleContextMenuSelection
       and more
 ```
+
+## Addressing Serialization and de-serialization of a list of mixed classes derived from a base class
+
+**Case** - 
+We have a list of VizConfig objects, but the list members can be ScadaLinePlotVizConfig objects/ PMULinePlotVizConfig objects / ScadaMapVizConfig objects / PMUMapVizConfig objects since these all are derived from VizConfig base class.
+
+**Problem Statement** - 
+If you have a list of mixed types of classes derived from a class that are serialized, then while de-serialization, we cannot figure out the specific class type (It is possible, by inspecting properties of the serialized JSON string, but it is not a beautiful solution). 
+
+1. Wrapping a class with Class with class name can be one of the solution -- https://stackoverflow.com/questions/38679972/determine-type-during-json-deserialize
+
+2. Another idea can be to use an immutable string property in the object that specifies the class type, which will be useful for de-serialization. 
+
+I think solution 2 would be a good idea for our problem since the classes to be serialized are designed by us.

@@ -1,19 +1,19 @@
 ## Data Structure Hierarchy for the dashboard
 ```
 Board
-  Rows => Each row has optional name, position, event emitter that sends events to board.
-    Cells => Each cell has optional name, position, width, height, width mode, height mode etc
+    Cells => Each cell has optional name, row position, column position, width, height, width mode, height mode etc
       UserControl that can acquire data config via UI as well as functions. Hence the VizConfig will be a member of the
       User Control. This should implement an interface with the
       following methods.
-      InvokeConfigUI, SetDataCofig(IRelaventConfigInterface), GetConfig, GetConfigString,
+      InvokeConfigUI, SetDataCofig(List<IRelaventPointConfig>), GetCellConfig, GetCellConfigJSON,
       StopFetch, StartFetch (Handle the already running fetches), 
-      Event Emitter that emits events to board via rows (like write in main console)
+      Event Emitter that emits events to board(like write in main console)
       StartViz, StopViz, GetCurrentVizData, GetVizData
       ShowContextMenu, HandleContextMenuSelection
       and more
 ```
 
+There will also be fetchers for each type of Data point like ScadaFetcher, PMUFetcher, WebFetcher for fetching the point data from data sources.
 ## Addressing Serialization and de-serialization of a list of mixed classes derived from a base class
 
 **Case** - 

@@ -39,3 +39,6 @@ https://www.infoworld.com/article/3051617/application-development/how-to-work-wi
 https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/nullable-types/
 
 ## Change UserControls in WPF to achieve the tabbed view effect (If possible, use animations for transitions)
+
+## Handling Custom Data structure values for plotting in livecharts
+https://lvcharts.net/App/examples/v1/wpf/Types%20and%20Configuration

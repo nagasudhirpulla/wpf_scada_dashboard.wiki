@@ -28,6 +28,8 @@ If you have a list of mixed types of classes derived from a class that are seria
 
 I think solution 2 would be a good idea for our problem since the classes to be serialized are designed by us.
 
+http://skrift.io/articles/archive/bulletproof-interface-deserialization-in-jsonnet/
+
 ## Get the type of a variable / object in C#
 https://msdn.microsoft.com/en-us/library/system.object.gettype(v=vs.110).aspx
 

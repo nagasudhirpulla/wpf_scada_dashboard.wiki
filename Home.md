@@ -45,3 +45,6 @@ https://lvcharts.net/App/examples/v1/wpf/Types%20and%20Configuration
 
 ## Messaging from parent to child using event handlers
 https://stackoverflow.com/questions/14977927/how-do-i-pass-objects-in-eventargs
+
+## Newtonsoft serializing only non default values
+https://www.newtonsoft.com/json/help/html/ReducingSerializedJSONSize.htm
